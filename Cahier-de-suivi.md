@@ -67,4 +67,13 @@ On retrouve à ces liens nos esquisses de crazy 8s :
 * [Crazy 8s Victor](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/Crazy_victor.pdf)
 
 
+### Raffiner
 
+On a donc pu réaliser les esquisses finales suivantes : 
+
+![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/final.png)
+![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/Final2.jpg)
+![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/final3.jpeg)
+
+
+Ces esquisses peuvent éventuellement être modifiées au cours du projet pour correspondre aux contraintes temporelles ou des données par exemple.
