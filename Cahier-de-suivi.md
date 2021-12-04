@@ -46,6 +46,13 @@ Dans le tableau ci-dessous, on retrouve le tableau des différentes données que
 | Date de dernière modification  | Nom artiste et nom musique             |   
 | Nom de la musique, artiste, album  | Temps d'écoute          |   
 
+Les données que l'on souhaite avoir sont : 
+* Nationalité de l'artiste
+* Genre de la musique
+* Temps d'écoute et nombres d'écoute
+* Chanteur
+* Nom de la musique
+
 
 
 
