@@ -18,12 +18,12 @@ Nous avons formulé 10 questions au format "How might we?":
 2. Comment pourrait-on représenter l'écoute sur les différents appareils ?
 3. Comment pourrait-on représenter la timeline de l'année de sortie des albums ?
 4. Comment pourrait-on relier les membres du groupe à travers leurs musiques ?
-* Comment pourrait-on visualiser les genres de musiques les plus écoutées ?
-* Comment pourrait-on visualiser la durée de l'écoute de chaque saison ?
-* Comment pourrait-on visualiser la langue des chansons écoutées ?
-* Comment pourrait-on visualiser la durée d'écoute en fonction des années, mois et jours ?
-* Comment pourrait-on visualiser les playlists des différentes personnes ?
-* Comment pourrait-on visualiser la lecture des playlists auto-générées?
+5. Comment pourrait-on visualiser les genres de musiques les plus écoutées ?
+6. Comment pourrait-on visualiser la durée de l'écoute de chaque saison ?
+7. Comment pourrait-on visualiser la langue des chansons écoutées ?
+8. Comment pourrait-on visualiser la durée d'écoute en fonction des années, mois et jours ?
+9. Comment pourrait-on visualiser les playlists des différentes personnes ?
+10. Comment pourrait-on visualiser la lecture des playlists auto-générées?
 
 ### Brainstorming 
 Nous avons sélectionné 
