@@ -13,5 +13,14 @@ Mise en place du groupe et choix du sujet. Nous avions dans un premier temps pen
 # Du 23/11/2021 au 30/11/2021
 Nous avons commencé à préciser notre projet durant cette période. Les grandes étapes sont listées ci-dessous
 ### Situer le contexte 
-![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/Liste_questions.pdf)
+Nous avons formulé 10 questions au format "How might we?":
+* Comment pourrait-on visualiser la nationalité des artistes ?
+* Comment pourrait-on représenter l'écoute sur les différents appareils ?
+* Comment pourrait-on représenter la timeline de l'année de sortie des albums ?
+* Comment pourrait-on relier les membres du groupe à travers leurs musiques ?
+* Comment pourrait-on visualiser les genres de musiques les plus écoutées ?
+* Comment pourrait-on visualiser la durée de l'écoute de chaque saison ?
+* Comment pourrait-on visualiser la langue des chansons écoutées ?
+* Comment pourrait-on visualiser la durée d'écoute en fonction des années, mois et jours ?
+* 
 
