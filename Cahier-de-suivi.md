@@ -11,7 +11,7 @@ L'objectif de ce document est dé présenter le travail effectué dans le cadre 
 Mise en place du groupe et choix du sujet. Nous avions dans un premier temps pensé à l'utilisation des données lié à nos déplacements TCL. Cependant, nous ne savions pas quelles données allaient être accessible et le temps de réponse de TCL à notre demande a été trop long pour que l'on continue sur cette idée. Nous avons donc décidé d'orienter notre réflexion sur le traitement de données musicales. En effet, en discutant entre nous, nous sommes arrivés à la conclusion que nous utilisions tous une application pour écouter de la musique. De fait, nous avons demandé aux différentes applications (Spotify et Deezer) de nous envoyer nos données personnelles liées à nos comptes. 
 
 ## Du 23/11/2021 au 30/11/2021
-Nous avons commencé à préciser notre projet durant cette période. Les grandes étapes sont listées ci-dessous
+Nous avons commencé à préciser notre projet durant cette période. De plus, nous avons également reçu nos données sur la plateforme Spotify Les grandes étapes sont listées ci-dessous
 ### Situer le contexte 
 Nous avons formulé 10 questions au format "How might we?":
 1.  Comment pourrait-on visualiser la nationalité des artistes ?
@@ -38,6 +38,8 @@ Nous retrouvons les différentes esquisses ci-dessous :
 ![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut8.png)
 
 ### Esquisser les données
+Dans le tableau ci-dessous, on retrouve le tableau des différentes données que Spotify nous a transmis :
+
 | PlayLists  | Streaming History          | 
 | :---------------: |:---------------:| 
 | Nom |  endTime        |  
