@@ -26,6 +26,9 @@ Nous avons formulé 10 questions au format "How might we?":
 10. Comment pourrait-on visualiser la lecture des playlists auto-générées?
 
 ### Brainstorming 
-Nous avons sélectionné 
+Nous avons sélectionné les questions 4 et 5 suite à un vote des différents membres du groupe (3 votes par personne)
+Nous retrouvons les différentes esquisses ci-dessous :
+![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut1.jpeg)
+
 
 
