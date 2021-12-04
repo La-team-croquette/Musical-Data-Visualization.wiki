@@ -37,6 +37,12 @@ Nous retrouvons les différentes esquisses ci-dessous :
 ![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut7.png)
 ![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut8.png)
 
+### Esquisser les données
+| Aligné à gauche  | Centré          | Aligné à droite |
+| :--------------- |:---------------:| -----:|
+| Aligné à gauche  |   ce texte        |  Aligné à droite |
+| Aligné à gauche  | est             |   Aligné à droite |
+| Aligné à gauche  | centré          |    Aligné à droite |
 
 
 
