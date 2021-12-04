@@ -78,7 +78,7 @@ On a donc pu réaliser les esquisses finales suivantes :
 
 Ces esquisses peuvent éventuellement être modifiées au cours du projet pour correspondre aux contraintes temporelles ou des données par exemple.
 
-## Du 10/11/2021 au 09/11/2021
+## Du 10/11/2021 au 09/12/2021
 
 Durant cette phase, nous avons eu l'occasion de réaliser notre document de cadrage. Ce document a pour objectifs de finaliser le cadrage du projet (sujet, disponibilité des données, approche...), d'identifier les travaux important liés au projet, proposer les premières pistes de conception et de valider nos choix techniques. 
 
