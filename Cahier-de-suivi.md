@@ -33,6 +33,11 @@ Nous retrouvons les différentes esquisses ci-dessous :
 ![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut3.png)
 ![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut4.png)
 ![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut5.png)
+![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut6.png)
+![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut7.png)
+![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut8.png)
+
+
 
 
 
