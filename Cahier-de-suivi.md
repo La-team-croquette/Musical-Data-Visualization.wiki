@@ -53,8 +53,13 @@ Les données que l'on souhaite avoir sont :
 * Chanteur
 * Nom de la musique
 
+les données que l'on peut récupérer : 
+* Requêter l'API de Spotify pour avoir les informations sur les musiques (pour la nationalité de l'artiste et le genre des musiques)
+* Déduire le temps d'écoute et le nombre d'écoutes des données que l'on possède déjà 
 
+### Crazy 8s
 
-
+On retrouve à ces liens nos esquisses de crazy 8s : 
+[Crazy 8s Marion](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/Marion.jpg)
 
 
