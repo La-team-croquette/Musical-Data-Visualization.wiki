@@ -60,6 +60,11 @@ les données que l'on peut récupérer :
 ### Crazy 8s
 
 On retrouve à ces liens nos esquisses de crazy 8s : 
-[Crazy 8s Marion](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/Marion.jpg)
+
+* [Crazy 8s Marion](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/Marion.jpg)
+* [Crazy 8s Jeremy](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/Jeremy.jpeg)
+* [Crazy 8s Tom](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/tom.jpg)
+* [Crazy 8s Victor](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/Crazy_victor.pdf)
+
 
 
