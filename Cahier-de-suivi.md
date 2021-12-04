@@ -1,4 +1,4 @@
-# Document de cadrage
+# Document de suivi
 
 _Musical Data Visualisation_
 
