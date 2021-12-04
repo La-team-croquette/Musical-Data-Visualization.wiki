@@ -38,11 +38,11 @@ Nous retrouvons les différentes esquisses ci-dessous :
 ![](https://github.com/La-team-croquette/Musical-Data-Visualization/blob/main/Esquisses/debut8.png)
 
 ### Esquisser les données
-| Aligné à gauche  | Centré          | Aligné à droite |
-| :--------------- |:---------------:| -----:|
-| Aligné à gauche  |   ce texte        |  Aligné à droite |
-| Aligné à gauche  | est             |   Aligné à droite |
-| Aligné à gauche  | centré          |    Aligné à droite |
+| PlayLists  | Streaming History          | 
+| :---------------: |:---------------:| 
+| Nom |  endTime        |  
+| Date de dernière modification  | Nom artiste et nom musique             |   
+| Nom de la musique, artiste, album  | Temps d'écoute          |   
 
 
 
