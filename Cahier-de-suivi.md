@@ -89,4 +89,4 @@ Ce document est accessible dans notre Wiki à la page : [Document de cadrage](ht
 Cette phase est une phase de peer-review, nous avons donc évalué le document de cadrage d'un autre groupe et un autre groupe a évalué notre travail :
  
 - [Notre document de peer-review ](https://docs.google.com/document/d/15YarWW1tKUtvV3KEgqP_9kv6s_jvm8Ky_Izq_KDIH3k/edit)
-- Le document de peer-review de notre travail
+- [Le document de peer-review de notre travail](https://docs.google.com/document/d/1fzFJkyIIAHzbxHgis8UgeTybS7fqEeh3pPoLwle-txs/edit)
