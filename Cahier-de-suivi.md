@@ -78,8 +78,15 @@ On a donc pu réaliser les esquisses finales suivantes :
 
 Ces esquisses peuvent éventuellement être modifiées au cours du projet pour correspondre aux contraintes temporelles ou des données par exemple.
 
-## Du 10/11/2021 au 09/12/2021
+## Du 01/12/2021 au 09/12/2021
 
 Durant cette phase, nous avons eu l'occasion de réaliser notre document de cadrage. Ce document a pour objectifs de finaliser le cadrage du projet (sujet, disponibilité des données, approche...), d'identifier les travaux important liés au projet, proposer les premières pistes de conception et de valider nos choix techniques. 
 
 Ce document est accessible dans notre Wiki à la page : [Document de cadrage](https://github.com/La-team-croquette/Musical-Data-Visualization/wiki/Document-de-cadrage)
+
+## Du 10/12/2021 au 14/12/2021
+
+Cette phase est une phase de peer-review, nous avons donc évalué le document de cadrage d'un autre groupe et un autre groupe a évalué notre travail :
+ 
+- [Notre document de peer-review ](https://docs.google.com/document/d/15YarWW1tKUtvV3KEgqP_9kv6s_jvm8Ky_Izq_KDIH3k/edit)
+- Le document de peer-review de notre travail
