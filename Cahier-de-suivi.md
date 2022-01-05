@@ -144,11 +144,10 @@ Ce qu'il reste à faire :
 #### Résumé Jérémy
 
 Ce qui a été fait : 
-- Checkboxs permettant de sélectionner
-- 
-- 
+- Checkboxs permettant de sélectionner un genre
+- Filtrer dataset en fonction du genre musicale
 
 Ce qu'il reste à faire : 
-
-
-
+- Refaire le style, car problèmes avec bootstrap
+- Mettre les vraies données
+- Faire en sorte que quand on clique sur une checkbox ça remette à jour le graphqique
