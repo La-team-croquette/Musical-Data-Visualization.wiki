@@ -102,3 +102,27 @@ De plus, nous nous sommes réparti des rôles afin que chacun puisse se concentr
 - Jérémy : mise en place du tri par genre
 - Victor : tri des données
 
+## Du 14/12/2021 au 05/01/2022
+
+#### Résumé Tom:
+
+Ce qui a été fait :
+- Templete du site internet à partir de BootStrap...
+- Visualisation des musiques communes 
+- graphe indiquant le nombre de musiques par personnes
+
+Ce qu'il reste à faire : 
+- Faire d'autres graphiques informatifs ?
+- Régler le problème d'une musique indiscipliné
+
+#### Résumé Victor:
+
+
+
+#### Résumé Marion
+
+### Résumé Jérémy
+
+
+
+
