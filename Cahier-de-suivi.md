@@ -95,3 +95,10 @@ Cette phase est une phase de peer-review, nous avons donc évalué le document d
 
 Création du projet WebStorm pour la visualisation, prise en main des différents outils, exploration des données et recherche d'exemples déjà existants et réutilisation. 
 
+De plus, nous nous sommes réparti des rôles afin que chacun puisse se concentrer sur une partie du projet:
+
+- Tom : la visualisation avec les noeuds et les liens
+- Marion : mise en place du curseur lié au temps
+- Jérémy : mise en place du tri par genre
+- Victor : tri des données
+
