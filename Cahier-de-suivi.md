@@ -107,22 +107,48 @@ De plus, nous nous sommes réparti des rôles afin que chacun puisse se concentr
 #### Résumé Tom:
 
 Ce qui a été fait :
-- Templete du site internet à partir de BootStrap...
+- Modèle du site internet à partir de BootStrap…
 - Visualisation des musiques communes 
 - graphe indiquant le nombre de musiques par personnes
+- Créer les fichiers nœuds-liens
 
 Ce qu'il reste à faire : 
 - Faire d'autres graphiques informatifs ?
 - Régler le problème d'une musique indiscipliné
+- calculer les informations sur les données
+- Ajouter les jours d'écoutes sur les liens
 
 #### Résumé Victor:
 
+Ce qui a été fait : 
+- Requêter l'API pour récupérer le genre des musiques
+- Réduction du nombre de genres
 
+Ce qu'il reste à faire :
+- Pie chart indiquant la répartition des genres 
+- Ajouter la nationalité des artistes et pie chart de la répartition de la nationalité des artistes
+- Temps d'écoute total de chaque artiste
 
 #### Résumé Marion
 
-### Résumé Jérémy
+Ce qui a été fait : 
+- Slider temporel qui contient uniquement les dates où il y a eu des écoutes
+- Graphique représentant le temps d'écoute au cours du temps 
+- Dropdown qui permet de sélectionner la timeline souhaitée (mois, année, semaines…)
 
+Ce qu'il reste à faire : 
+- Trier les données par mois, semaines et année
+- Faire du scale sur le diagramme et rajouter une échelle cohérente
+- Faire une carte montrant la répartition des nationalités des artistes
+
+#### Résumé Jérémy
+
+Ce qui a été fait : 
+- Checkboxs permettant de sélectionner
+- 
+- 
+
+Ce qu'il reste à faire : 
 
 
 
