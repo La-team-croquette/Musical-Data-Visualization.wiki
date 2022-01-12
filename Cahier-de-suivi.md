@@ -150,4 +150,15 @@ Ce qui a été fait :
 Ce qu'il reste à faire : 
 - Refaire le style, car problèmes avec bootstrap
 - Mettre les vraies données
-- Faire en sorte que quand on clique sur une checkbox ça remette à jour le graphqique
+- Faire en sorte que quand on clique sur une checkbox ça remette à jour le graphique
+
+## Du 05/12/2021 au 12/01/2022
+
+Durant cette période nous avons fixé certains bogues tels que : 
+- Musique indisciplinée remise à sa place
+- Filtre sur le genre musical combiné avec les jours 
+- Affichage dynamique du pie chart
+
+De plus, nous avons également prit certaines décisions concernant : 
+- L'affichage des genres : les genres sont caractérisés par différents types sur l'API spotify. Nous avons décidé de garder pour une musique donnée l'ensemble des genres qui lui sont reliés. De fait, dans la légende situé à gauche de l'écran, on peut voir ces différents genres. 
+- Rajouter une sélection plus précise sur les musiques pour le graphe principal. 
