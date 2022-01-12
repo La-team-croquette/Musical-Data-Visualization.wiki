@@ -162,3 +162,11 @@ Durant cette période nous avons fixé certains bogues tels que :
 De plus, nous avons également prit certaines décisions concernant : 
 - L'affichage des genres : les genres sont caractérisés par différents types sur l'API spotify. Nous avons décidé de garder pour une musique donnée l'ensemble des genres qui lui sont reliés. De fait, dans la légende situé à gauche de l'écran, on peut voir ces différents genres. 
 - Rajouter une sélection plus précise sur les musiques pour le graphe principal. 
+
+## Le 12/01/2022 (soutenance)
+
+Remarques du professeur : 
+- Uniformiser les couleurs entre personnes et genres musicaux dans les diféfrents charts
+- Uniformiser les styles.
+
+Nous avons réalisé les modifications à la suite de la soutenance.
